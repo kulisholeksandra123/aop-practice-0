@@ -1,0 +1,4 @@
+/Users/aleksandrakulis/PycharmProjects/aop-practice-0/.venv/bin/python /Users/aleksandrakulis/PycharmProjects/aop-practice-0/homework1/home_work1.py
+13
+
+Process finished with exit code 0
