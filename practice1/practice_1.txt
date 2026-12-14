@@ -1,0 +1,6 @@
+/Users/aleksandrakulis/PycharmProjects/aop-practice-0/.venv/bin/python /Users/aleksandrakulis/PycharmProjects/aop-practice-0/practice1/practice_1.py
+1. Cума = 20, is_valid = True
+2. Cклали тест = 3
+3. Олена: 85 | True
+
+Process finished with exit code 0
