@@ -1,0 +1,7 @@
+/Users/aleksandrakulis/PycharmProjects/aop-practice-0/.venv/bin/python /Users/aleksandrakulis/PycharmProjects/aop-practice-0/practice2/practice_2.py
+[10, 20, 34, 76, 98]
+Індекс 76 => 3
+Індекс 50 => -1
+['A', 'B', 'C', 'D', 'E', 'F']
+
+Process finished with exit code 0
